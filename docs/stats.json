@@ -1,8 +1,8 @@
 {
-  "last_update_utc": "2026-12-13T18:27:30.454767+00:00",
+  "last_update_utc": "2026-12-14T08:20:51.304053+00:00",
   "mode": "full",
   "counts": {
-    "domain": 485426,
+    "domain": 485489,
     "url": 6927,
     "ip": 18922,
     "ip6": 6,
@@ -11,44 +11,44 @@
   "in_progress": null,
   "state": {
     "domain": {
-      "max_id": 1210818,
-      "last_full_sync": "2026-12-13T18:26:31.951072+00:00",
+      "max_id": 1210962,
+      "last_full_sync": "2026-12-14T08:19:28.113463+00:00",
       "last_delta_sync": "2026-05-17T22:11:24.276260+00:00",
-      "total_count": 485586
+      "total_count": 485649
     },
     "url": {
       "max_id": 1193716,
-      "last_full_sync": "2026-12-13T18:26:50.943484+00:00",
+      "last_full_sync": "2026-12-14T08:19:39.979022+00:00",
       "last_delta_sync": "2026-05-17T22:11:25.915892+00:00",
       "total_count": 6927
     },
     "ip": {
       "max_id": 1210638,
-      "last_full_sync": "2026-12-13T18:27:25.966836+00:00",
+      "last_full_sync": "2026-12-14T08:20:47.891461+00:00",
       "last_delta_sync": "2026-05-17T22:11:27.271738+00:00",
       "total_count": 18922
     },
     "ip6": {
       "max_id": 780782,
-      "last_full_sync": "2026-12-13T18:27:28.042289+00:00",
+      "last_full_sync": "2026-12-14T08:20:49.783096+00:00",
       "last_delta_sync": "2026-05-17T22:11:28.677553+00:00",
       "total_count": 6
     },
     "ip6net": {
       "max_id": 0,
-      "last_full_sync": "2026-12-13T18:27:29.546551+00:00",
+      "last_full_sync": "2026-12-14T08:20:50.360924+00:00",
       "last_delta_sync": "2026-05-17T22:11:29.708890+00:00",
       "total_count": 0
     }
   },
   "db": {
     "per_type_active": {
-      "domain": 485467,
+      "domain": 485530,
       "ip": 18922,
       "ip6": 6,
       "url": 6927
     },
-    "total_active": 511322,
+    "total_active": 511385,
     "removed": 52,
     "by_connectiontype": {
       "AC": 8702,
@@ -58,16 +58,16 @@
       "MF": 5032,
       "MM": 206,
       "OT": 108685,
-      "PH": 358374
+      "PH": 358437
     },
     "by_category": {
-      "BP": 262273,
+      "BP": 262274,
       "CA": 1316,
       "MC": 57147,
       "MD": 68117,
       "MI": 4390,
       "MU": 3581,
-      "PH": 114498
+      "PH": 114560
     }
   }
 }
