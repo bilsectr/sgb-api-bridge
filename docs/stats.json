@@ -1,73 +1,73 @@
 {
-  "last_update_utc": "2026-12-23T18:17:43.003160+00:00",
+  "last_update_utc": "2026-12-24T03:53:09.949661+00:00",
   "mode": "full",
   "counts": {
-    "domain": 487488,
+    "domain": 487531,
     "url": 6927,
-    "ip": 19337,
+    "ip": 19354,
     "ip6": 6,
     "ip6net": 0
   },
   "in_progress": null,
   "state": {
     "domain": {
-      "max_id": 1216196,
-      "last_full_sync": "2026-12-23T18:16:52.918005+00:00",
+      "max_id": 1216292,
+      "last_full_sync": "2026-12-24T03:52:19.541605+00:00",
       "last_delta_sync": "2026-05-17T22:11:24.276260+00:00",
-      "total_count": 487662
+      "total_count": 487691
     },
     "url": {
       "max_id": 1193716,
-      "last_full_sync": "2026-12-23T18:17:04.012289+00:00",
+      "last_full_sync": "2026-12-24T03:52:32.347618+00:00",
       "last_delta_sync": "2026-05-17T22:11:25.915892+00:00",
       "total_count": 6927
     },
     "ip": {
-      "max_id": 1216214,
-      "last_full_sync": "2026-12-23T18:17:39.636364+00:00",
+      "max_id": 1216248,
+      "last_full_sync": "2026-12-24T03:53:07.982825+00:00",
       "last_delta_sync": "2026-05-17T22:11:27.271738+00:00",
-      "total_count": 19337
+      "total_count": 19354
     },
     "ip6": {
       "max_id": 780782,
-      "last_full_sync": "2026-12-23T18:17:41.124099+00:00",
+      "last_full_sync": "2026-12-24T03:53:08.651000+00:00",
       "last_delta_sync": "2026-05-17T22:11:28.677553+00:00",
       "total_count": 6
     },
     "ip6net": {
       "max_id": 0,
-      "last_full_sync": "2026-12-23T18:17:42.347527+00:00",
+      "last_full_sync": "2026-12-24T03:53:09.241503+00:00",
       "last_delta_sync": "2026-05-17T22:11:29.708890+00:00",
       "total_count": 0
     }
   },
   "db": {
     "per_type_active": {
-      "domain": 487529,
-      "ip": 19337,
+      "domain": 487572,
+      "ip": 19354,
       "ip6": 6,
       "url": 6927
     },
-    "total_active": 513799,
-    "removed": 70,
+    "total_active": 513859,
+    "removed": 56,
     "by_connectiontype": {
       "AC": 8715,
-      "BC": 15031,
+      "BC": 15038,
       "EK": 66,
       "MC": 15238,
       "MF": 5034,
       "MM": 206,
-      "OT": 109520,
-      "PH": 359989
+      "OT": 109537,
+      "PH": 360025
     },
     "by_category": {
-      "BP": 262505,
+      "BP": 262520,
       "CA": 1491,
-      "MC": 57523,
-      "MD": 68309,
+      "MC": 57540,
+      "MD": 68316,
       "MI": 4434,
       "MU": 3581,
-      "PH": 115956
+      "PH": 115977
     }
   }
 }
